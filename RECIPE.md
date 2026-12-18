@@ -43,9 +43,11 @@ For another upright dish, reuse the field and gesture handling only if a through
 
 ## Who is at the table
 
-| Scenario | Audience and finish | Voice and feedback |
+The [Concept of Operations](CONOPS.md) owns the four scenarios. Use these audience and voice cues when changing how the meal looks, reads or responds.
+
+| Scenario | Audience and perspective | Voice and feedback |
 | --- | --- | --- |
-| S1 · Return for lunch | A visitor follows the Pages link or opens a saved file. A whole plate appears. A reload starts over. | Put the food first. Warm gold, cream text and a dark table frame the dish. Keep the controls legible on a phone. If graphics fail, explain how to recover. |
-| S2 · Inspect and eat | The diner rotates the view, takes a bite and inspects the cut. Someone watching sees the same missing piece. A canceled gesture leaves the meal intact. | Short action labels distinguish eating, looking and resetting. Announce bite counts for people using assistive output. Keep the tally out of the visual centerpiece. |
-| S3 · Finish and return | Touch, mouse and keyboard users can reach an empty plate and order seconds without hunting the last speck. | Keep the same primary button. Change **Take a bite** to **Seconds?** only at the empty plate. Announce the fresh serving when it arrives. |
-| S4 · Cook again | A maintainer starts with a clean clone, reproduces the page and checks the evidence before changing it. | Keep work instructions here in the repo. Put only the diner experience in the rendered page. |
+| [S1](CONOPS.md#s1--come-back-for-lunch) | A visitor may have only a phone and a link or a saved file. | Put the food first. Warm gold, cream text and a dark table frame the dish. Keep the controls legible on a phone. If graphics fail, explain how to recover. |
+| [S2](CONOPS.md#s2--choose-a-mouthful) | The diner directs the meal. A nearby observer sees the same missing piece. | Short action labels distinguish eating, looking and resetting. Announce bite counts for people using assistive output. Keep the tally out of the visual centerpiece. |
+| [S3](CONOPS.md#s3--finish-and-ask-for-seconds) | Touch, mouse and keyboard users need to recognize when the plate is empty. | Keep the same primary button. Change **Take a bite** to **Seconds?** only at the empty plate. Announce the fresh serving when it arrives. |
+| [S4](CONOPS.md#s4--hand-over-the-kitchen) | A new maintainer may know nothing of the original conversation. | Keep work instructions here in the repo. Put only the diner experience in the rendered page. |

@@ -1,6 +1,6 @@
 # What shapes the kitchen
 
-These limits apply to the [recipe scenarios](RECIPE.md#who-is-at-the-table). Review them when their basis changes.
+These limits apply to the [operational scenarios](CONOPS.md). Review them when their basis changes.
 
 | ID | Limit and basis | Affected work | Recheck when |
 | --- | --- | --- | --- |

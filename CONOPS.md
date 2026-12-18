@@ -1,0 +1,52 @@
+# The Kitchen · Concept of Operations (CONOPS)
+
+**A diner should be able to come back for the same lunch. A different cook should be able to make it.**
+
+Our first plate looked ready. Then the diner tried to eat it. That moment tells us what matters here. The diner gets to choose a mouthful, see where it went, finish the meal and ask for seconds. The cook leaves enough behind for someone else to keep that experience alive.
+
+## S1 · Come back for lunch
+
+A diner opens [the table](https://xasmodeanx.github.io/kitchen/) on a phone or computer. They may have only the link. In a browser with working 3D graphics, they find a fresh stack, recognize the pancakes and toppings, and can decide where to start.
+
+**Coming back later.** A diner can [save a serving](README.md) before going offline. The file keeps that edition of the meal. It opens on its own, even if the kitchen has since changed the menu. Opening the link on another device starts a separate meal.
+
+**If the plate never appears.** The page explains when graphics are unavailable and disables the controls. The diner can try a WebGL-capable browser with graphics acceleration. Losing the graphics context during lunch leaves a reload message. Reloading starts a full serving.
+
+## S2 · Choose a mouthful
+
+Imagine turning the plate to reach the blueberry behind the butter. The diner expects the berry to survive the turn. Once it is in view, a tap or click takes the bite. Tapping the raised rim leaves food behind it alone. Someone looking over the diner's shoulder can point to the missing piece.
+
+The diner can also let the kitchen choose with **Take a bite**, including by keyboard. A bite through the stack exposes the inside of each pancake, takes the affected toppings and leaves a few crumbs. **See layers** makes the cuts easier to inspect. The glaze returns with **Restack**. Eating with the layers apart still cuts through the aligned stack.
+
+**If attention shifts.** A canceled touch, drag or pinch leaves the portion intact. The diner can put the device down and continue while that page stays loaded. **Reset view** brings the stack back together and restores the opening angle. The missing bites stay missing.
+
+## S3 · Finish and ask for seconds
+
+When only a little is left, the last mouthful clears the scraps, berries and crumbs. The diner can see the empty plate. The same button now offers **Seconds?** A diner using a keyboard can stay on that control. The page provides a status message for each bite, the empty plate and the new serving.
+
+The diner can leave the plate empty or order again. Seconds brings back all four pancakes, the toppings and the opening view. A friend taking over the same open page inherits the plate as it stands. Handing them the link gives them a fresh one.
+
+| When the diner… | What they come back to |
+| --- | --- |
+| Resets the view halfway through | The same half-eaten lunch from the opening angle |
+| Reloads, reopens a saved file or follows the link anew | A whole serving of the edition they opened |
+| Chooses **Seconds?** after finishing | Another full stack in the same page |
+
+## S4 · Hand over the kitchen
+
+A new cook, including someone working in a later chat, may arrive with only [the repository](https://github.com/xasmodeanx/kitchen). Their first job is to establish what the diner receives. They read the [recipe](RECIPE.md), recreate the meal from the editable ingredients, compare it with the serving kept in the repository and check the live table separately. They try a bite, inspect the cut and order seconds.
+
+**If the previous cook stopped midway.** The editable recipe, the packaged page and the live lunch can differ. Keep all three intact. Identify which version diners can reach and which changes are visible in the checkout. A fresh clone cannot reveal unpublished work on another device. If the live page cannot be checked, record that uncertainty. Follow the [recovery guide](AGENTS.md#serve-and-recover) before trying to serve anything again.
+
+The handover succeeds when a cook can reproduce the served meal and explain the evidence without the original conversation. If versions disagree, leave the discrepancy and the next safe check visible until they agree. A later change carries its updated recipe and checks with it.
+
+## How we know
+
+| Situation | What to look for | Paired checks |
+| --- | --- | --- |
+| S1 | A recognizable, reachable plate | T001 and T002 |
+| S2 | Intentional bites, visible consequences and inspection without losing food | T003–T006 and T009 |
+| S3 | A clean plate and a complete second serving | T007 and T008 |
+| S4 | Reproducible lunch and an accurate handover | T010 and T011 |
+
+The [requirements](REQUIREMENTS.md) state the promises. The [verification record](VERIFICATION.md) distinguishes tested outcomes from observations and open questions. The [constraints](CONSTRAINTS.md) explain what could prevent a diner or cook from completing the journey.

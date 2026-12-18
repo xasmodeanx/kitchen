@@ -1,6 +1,6 @@
 # What makes this lunch
 
-The diner asked for lifelike Three.js food, a seat on GitHub Pages, a way to eat and come back for seconds, and a recipe another cook can maintain. The original inspection-only plate is preserved in history. See [use and design](RECIPE.md), [limits](CONSTRAINTS.md) and [paired checks](VERIFICATION.md).
+The diner asked for lifelike Three.js food, a seat on GitHub Pages, a way to eat and come back for seconds, and a recipe another cook can maintain. The original inspection-only plate is preserved in history. See [operational scenarios](CONOPS.md), [recipe and design](RECIPE.md), [limits](CONSTRAINTS.md) and [paired checks](VERIFICATION.md).
 
 | ID | Requirement | In plain English | Why it matters |
 | --- | --- | --- | --- |

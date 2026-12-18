@@ -4,7 +4,7 @@
 
 Four pancakes, two pats of butter, blueberries, mint and maple syrup. You can turn the plate, lift the pancakes apart, and eat the whole stack. Seconds are on the house.
 
-**Save lunch for later.** Download [the single HTML file](https://raw.githubusercontent.com/xasmodeanx/kitchen/main/index.html) and open it in a WebGL browser. Keep the file anywhere. Its scripts, fonts and textures work offline. Each new page load starts with a full plate.
+**Save an offline copy.** Download [the single HTML file](https://raw.githubusercontent.com/xasmodeanx/kitchen/main/index.html) and open it in a WebGL browser. Keep the file anywhere. Its scripts, fonts and textures work offline. Each new page load starts with a full plate.
 
 | When you want to… | At the table |
 | --- | --- |
@@ -26,6 +26,7 @@ That was how we discovered the difference between a beautiful stack and lunch. W
 
 ### Back in the kitchen
 
+- [Concept of Operations (CONOPS)](CONOPS.md) follows a diner from the first bite to seconds and a new cook through the handover.
 - [Recipe card](RECIPE.md) covers the ingredients, the order of assembly, and why a bite works.
 - [Kitchen notes for the next cook](AGENTS.md) explain how to check the current plan, reproduce lunch and keep the records current.
 - [What to preserve](REQUIREMENTS.md) pairs with [how to check it](VERIFICATION.md). [Constraints](CONSTRAINTS.md) explain which changes need special care.

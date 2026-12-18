@@ -6,7 +6,7 @@ The first meal is complete. [Eat it here](https://xasmodeanx.github.io/kitchen/)
 
 For a fresh start, clone [the kitchen](https://github.com/xasmodeanx/kitchen) and open the repository root. The default branch contains the editable recipe and the served file.
 
-1. Start at [README](README.md) for the experience, [recipe](RECIPE.md) for the design and [constraints](CONSTRAINTS.md) for limits.
+1. Start with the [README](README.md). Read the [Concept of Operations](CONOPS.md) for who does what, the [constraints](CONSTRAINTS.md) for limits and the [recipe](RECIPE.md) for the design.
 2. Check `git status -sb`, `git remote -v` and `git log -1 --oneline`. Verify the intended checkout and compare the remote before any write. Preserve other edits. A saved HTML file is enough to eat. A clone is the editable kitchen.
 3. Read the affected [promises](REQUIREMENTS.md) and [checks](VERIFICATION.md). Reproduce the current serving before changing it. A mismatch is a reason to compare the two versions before replacing either.
 
@@ -32,8 +32,8 @@ Open `src/index.html` to work on the editable version. Run `node build.cjs` to w
 | What changed | Update and check |
 | --- | --- |
 | Ingredients, scale, appearance or cutting | Edit the recipe and relevant tests. Inspect a whole serving, overlapping cuts, the empty plate and seconds. |
-| Controls, audience, interruptions or recovery | Reconcile the README and recipe scenarios. Try touch, keyboard and the affected failure path. |
-| Purpose, limits or promised outcome | Agree on the change first. Revisit constraints, preserve the requirement ID for the same need, add a new ID for a different one and pair each with a check. Keep replaced decisions in Git. |
+| Controls, audience, interruptions or recovery | Update the affected [CONOPS](CONOPS.md) scenario first. Reconcile the README, recipe cues and verification links using the same scenario ID. Try touch, keyboard and the affected failure path. |
+| Purpose, limits or promised outcome | Agree on the change first. Revisit the affected scenario and constraints, preserve the requirement ID for the same need, add a new ID for a different one and pair each with a check. Keep replaced decisions in Git. |
 | Tooling, browser library or hosting | Record versions, licenses and the reason. Verify the clean build, offline replay and served bytes. Recheck shader markers when Three.js changes. |
 | New work or pause | Update **Where we are** with the outcome, what is done, remaining checks and the next safe step. Record actual results and gaps in verification. |
 
