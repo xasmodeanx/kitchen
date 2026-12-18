@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Buttermilk Pancakes · The Kitchen</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <canvas tabindex="0" aria-label="Four buttermilk pancakes with maple syrup, butter, blueberries and mint on a ceramic plate. Tap the food to take a bite. Drag or use arrow keys to orbit, plus and minus to zoom, Home to reset."></canvas>
+    <header>
+      <div class="brand"><svg viewBox="0 0 40 36" aria-hidden="true"><path d="M2 29h36M5 25a15 15 0 0 1 30 0ZM17 6h6m-3 0v4M11 20q1-3 5-5"/></svg>The Kitchen</div>
+      <button id="full" aria-label="Enter full screen" title="Enter full screen"><svg viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5M4 15v5h5m6 0h5v-5"/></svg></button>
+    </header>
+    <section>
+      <div class="kicker">Breakfast <i></i> 01</div>
+      <h1>Buttermilk<br><em>Pancakes</em></h1>
+      <p id="description">Four golden pancakes with salted butter, warm maple syrup, and fresh blueberries.</p>
+      <div class="actions">
+        <button id="bite"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 2v6q0 3 3 3t3-3V2M7 2v20M19 22V2q-5 3-5 11h5"/></svg><span>Take a bite</span></button>
+        <button id="layers" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m2 7 10-5 10 5-10 5ZM2 12l10 5 10-5M2 17l10 5 10-5"/></svg><span>See layers</span></button>
+      </div>
+      <span id="announcement" role="status"></span>
+    </section>
+    <footer>
+      <div class="hint"><svg viewBox="0 0 32 24"><path d="M12 5C6 6 2 8 2 12s6 7 14 7 14-3 14-7c0-3-4-6-10-7M9 2l4 3-3 4"/></svg><span id="hint">Tap food to eat · Drag to rotate</span></div>
+      <div class="controls">
+        <button id="spin" aria-label="Auto-rotate" aria-pressed="false" title="Auto-rotate"><svg viewBox="0 0 24 24"><path d="M5 7a9 9 0 0 1 15 2l-1-5m1 5-5-1M19 17a9 9 0 0 1-15-2l1 5m-1-5 5 1"/></svg></button>
+        <div class="zoom">
+          <button id="out" aria-label="Zoom out" title="Zoom out"><svg viewBox="0 0 24 24"><path d="M5 12h14"/></svg></button>
+          <button id="in" aria-label="Zoom in" title="Zoom in"><svg viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></svg></button>
+        </div>
+        <button id="reset" aria-label="Reset view" title="Reset view"><svg viewBox="0 0 24 24"><path d="M4 10a8.3 8.3 0 1 1 1 7M4 4v6h6"/></svg></button>
+      </div>
+    </footer>
+    <div id="loading" role="status">Warming the griddle…</div>
+  </main>
+  <script src="vendor/three.min.js"></script>
+  <script src="bites.js"></script>
+  <script src="food.js"></script>
+  <script src="kitchen.js"></script>
+</body>
+</html>

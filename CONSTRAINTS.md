@@ -1,0 +1,11 @@
+# What shapes the kitchen
+
+These limits apply to the [recipe scenarios](RECIPE.md#who-is-at-the-table). Review them when their basis changes.
+
+| ID | Limit and basis | Affected work | Recheck when |
+| --- | --- | --- | --- |
+| KIT-CON-01 | The chosen table is GitHub Pages. The current site serves static files from the root of public main. Repository contents are public. | S1, S4 · KIT-REQ-002, KIT-REQ-010. Keep secrets and private working records outside the repo. | Changing the host, visibility, branch or release path |
+| KIT-CON-02 | The requested medium is Three.js. The current renderer needs a working WebGL context. A browser can deny or lose it. | S1–S3 · KIT-REQ-001, KIT-REQ-003. Preserve a useful explanation when rendering stops. | Changing browser targets, materials or the renderer |
+| KIT-CON-03 | The bundled [Three.js license](src/vendor/three.LICENSE) and [Fraunces license](src/vendor/fraunces.LICENSE) travel with redistributed assets. | S1, S4 · KIT-REQ-010. The build includes both notices. | Replacing or redistributing dependencies |
+
+The recipe uses Three.js 0.160.1 and the Latin 500 roman and 400 italic Fraunces fonts from Fontsource 5.2.5. These versions describe this serving. The classic Three.js build permits direct offline opening and prints a deprecation warning. A module migration must recheck that opening path and the shader hooks in [bites.js](src/bites.js).
