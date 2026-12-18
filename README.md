@@ -26,6 +26,7 @@ That was how we discovered the difference between a beautiful stack and lunch. W
 
 ### Back in the kitchen
 
+- **Next lunch, still in planning** · [Cold turkey and avocado on sourdough](REQUIREMENTS.md#s6--turkey-and-avocado-lunch), with kettle chips and a dill pickle spear. See the [lunch plan](ROADMAP.md#s6--lunch-plan). Only maple is served today.
 - **Returning to cook?** The [honey order](REQUIREMENTS.md#s5--honey-order) is on hold. Its limit of one stack per meal applies to that order. Read the [current plan](ROADMAP.md), [working instructions](AGENTS.md) and [change history](CHANGELOG.md).
 - [Concept of Operations](CONOPS.md) follows the diner and the cook. [Audience](AUDIENCE.md) and [voice](VOICE.md) explain who sees what and how the table responds.
 - [Recipe 01](RECIPE.md) gives the ingredients and method. [Architecture](ARCHITECTURE.md) explains the design and trade-offs.

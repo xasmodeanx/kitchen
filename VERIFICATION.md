@@ -2,6 +2,30 @@
 
 The [requirements](REQUIREMENTS.md) state what the diner and the next cook need. Each implemented row links the [operating situation](CONOPS.md), a [design decision](ARCHITECTURE.md), implementation symbols, an exercise and a result. The [plan index](tests/qa-browser/README.md) separates automated checks from visual and manual work.
 
+## S6 · Lunch acceptance plan
+
+These exercises cover the [agreed order](REQUIREMENTS.md#s6--turkey-and-avocado-lunch). Implementation is deferred while the [design](ARCHITECTURE.md#s6--lunch-options) is under discussion. Record separate evidence for the editable and saved lunch once built.
+
+| ID | Scenario and design | Implementation | Check and expected outcome | Evidence and result |
+| --- | --- | --- | --- | --- |
+| KIT-REQ-016<br>Deferred | S6 · Sandwich | Unbuilt | **T016** Compare the recipe and dish description with the plate. Reconstruct one sandwich from the pieces. Check both thick sourdough slices, thin oven-roasted turkey, Havarti, avocado and garlic aioli. Confirm identities from the ingredient record where appearance alone is ambiguous. | Not run. |
+| KIT-REQ-017<br>Deferred | S6 · Preparation | Unbuilt | **T017** Check for a cold preparation in the recipe and description. Look for conflicting cues such as steam or hot, bubbling cheese in the scene. | Not run. |
+| KIT-REQ-018<br>Deferred | S6 · Cut | Unbuilt | **T018** Before any bite, inspect from above and from the cut edges. Verify two complementary triangles with a diagonal through both slices and the filling. | Not run. |
+| KIT-REQ-019<br>Deferred | S6 · Chips | Unbuilt | **T019** Identify the kettle chips beside the sandwich and confirm the sea salt in the recipe. Check for one helping without imposing a chip count. | Not run. |
+| KIT-REQ-020<br>Deferred | S6 · Pickle | Unbuilt | **T020** Count one spear on arrival. Verify its lengthwise cut and check the recipe for dill pickle. | Not run. |
+| KIT-REQ-021<br>Deferred | S6 · Setting | Unbuilt | **T021** Check the opening view on phone and desktop, then turn the plate. Ask a viewer what the plate rests on and what color it is. A green plate or a green backdrop alone misses the request. | Not run. |
+| KIT-REQ-022<br>Deferred | S6 · Appearance | Unbuilt | **T022** At normal size, ask a fresh viewer what they see before naming the meal. Inspect the front, back and sides for depth, natural edges, believable scale and contact with the plate. Record the judgment and any distracting gaps. | Not run. |
+| KIT-REQ-023<br>Deferred | S6 · Choice | Unbuilt | **T023** Start with each food in separate trials. Alternate between them by tap and click. Check the chosen spot against the visible change and verify that untouched items remain. Try a rim tap, a gap and a canceled touch. None should take a bite. | Not run. |
+| KIT-REQ-024<br>Deferred | S6 · Bite marks | Unbuilt | **T024** Take an edge bite and an overlapping bite, leaving part of the same triangle after each. Turn the half into view. Check the missing bread and filling at both locations, the new interior and the intact neighboring half. Look for floating filling and walls across the overlap. | Not run. |
+| KIT-REQ-025<br>Deferred | S6 · Finish | Unbuilt | **T025** Leave a chip, the pickle and a sandwich half for last in separate trials. Finish everything else. Check that each finished triangle disappears while untouched food remains edible. Finish the last item and verify a clean plate. In a separate keyboard trial, use automatic bites to completion and check that no unfinished item disappears. | Not run. |
+| KIT-REQ-026<br>Deferred | S6 · Portion | Unbuilt | **T026** Finish one item early and try to get it back. Pause and reset the view. Finish lunch, then try taps, repeated Enter and Space, and any remaining actions. No food returns. Check focus, visible text, canvas description and announcements for a false refill offer, including delayed feedback. | Not run. |
+| KIT-REQ-027<br>Deferred | S6 · Offline | Unbuilt | **T027** Move just the saved serving to a clean location. Open it in a fresh browser profile with networking disabled. Confirm lunch loads, eat from each food and finish without a refill or a fetch for missing assets. | Not run. |
+| KIT-REQ-028<br>Deferred | S6 · Inspection | Unbuilt | **T028** Take bites from one triangle and a side. Record the plate, turn, zoom, pause with the page open and reset the view. Compare the actual cuts and remaining items at the original angle, including the untouched food. | Not run. |
+
+**One lunch from start to finish.** Try a chip first, take two bites from one triangle, pause and inspect the plate. Eat both halves and the remaining chips. Leave the pickle until last. The last bite ends lunch exactly once, even on a double activation. Repeat with a triangle last. Check at 360 × 640, 740 × 360 and desktop size with touch, pointer, keyboard and reduced motion. Compare visible feedback with what a listener receives. Record actual speech separately from inspecting labels.
+
+Keep reload and reopening cases open until their expected behavior is agreed. Run T010 and T011 against the lunch recipe and file once available. Separately replay maple including T008 at its original link and from a saved copy. Preserve its existing evidence and record any regressions. No sandwich browser plan or runner exists yet.
+
 ## S5 · Honey acceptance plan
 
 These [S5](CONOPS.md#s5--honey-pancakes-on-hold) checks follow the [order requirements](REQUIREMENTS.md#s5--honey-order). The work is on hold. No maple result counts as evidence for honey.

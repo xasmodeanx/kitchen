@@ -14,9 +14,11 @@ The cook is a warm host. Let the plate carry the joke. Use short, literal action
 
 **[S5 · Order on hold](CONOPS.md#s5--honey-pancakes-on-hold).** Keep the readback brief and use the diner's words. Offer suggestions as choices. Ask one question at a time and carry forward settled answers. If work resumes, check that the dish description and accessible text both identify honey. Make it clear when the [one-stack meal](CONSTRAINTS.md#portion-limit) is finished. A separate meal can have a fresh stack. Check what the primary control, description, canvas label and announcement each suggest and where focus lands. In short landscape, the description can disappear. The final words and controls remain open.
 
+**[S6 · Lunch in planning](CONOPS.md#s6--a-cold-lunch).** Call it a cold turkey and avocado sandwich. Let the cut faces show the filling against the green cloth. A chip can be the first bite or the last. Save the clean-plate message for the last food, even if both triangles went long ago. Check that the action, focus, description and announcement agree in short landscape and offline. Listen for a stale pancake prompt or refill offer after a fast final tap. See [T025 and T026](VERIFICATION.md#s6--lunch-acceptance-plan). Exact words and controls remain open.
+
 ## Listen as well as look
 
-The [entry page](src/index.html) supplies the initial description. [The viewer](src/kitchen.js) updates the status region after an action. An ordinary bite produces a count, the final bite reports the empty plate and next action, and refill reports a fresh stack. Resizing after a graphics interruption must leave the recovery message available.
+For maple, the [entry page](src/index.html) supplies the initial description. [The viewer](src/kitchen.js) updates the status region after an action. An ordinary bite produces a count, the final bite reports the empty plate and next action, and refill reports a fresh stack. Resizing after a graphics interruption must leave the recovery message available.
 
 **Current limitation.** During partial eating the canvas label still describes the original ingredients. The bite count cannot tell a listener which toppings are left. Do not infer screen-reader usability from a DOM assertion. Before changing accessible copy, compare what a listener can know with what someone looking at the plate sees. Ask whether the listener needs more information. If feedback is ever delayed, check it still describes the current serving when delivered.
 

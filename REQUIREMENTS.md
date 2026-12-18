@@ -2,6 +2,28 @@
 
 **Start with the order.** Use the applicable requirements and their [acceptance checks](VERIFICATION.md) to decide whether a meal meets the diner's needs. The [recipe](RECIPE.md) describes one way to make the maple serving. Other cooks can choose a different method.
 
+## S6 · Turkey and avocado lunch
+
+**Order agreed · 18 December 2026.** [Planning](ROADMAP.md#s6--lunch-plan) is underway. **Deferred** on these rows means the build awaits approval. The cook chose both sides at the diner's invitation. The [portion limit](CONSTRAINTS.md#lunch-portion) applies to the whole lunch. See the [scenario](CONOPS.md#s6--a-cold-lunch) and [acceptance plan](VERIFICATION.md#s6--lunch-acceptance-plan).
+
+| ID | Requirement | In plain English | Why it matters |
+| --- | --- | --- | --- |
+| KIT-REQ-016<br>Deferred | Each lunch shall include one sandwich of thinly sliced oven-roasted turkey, Havarti, avocado and garlic aioli between two thick slices of fresh sourdough. | Make one turkey and avocado sandwich with the chosen cheese, spread and bread. | These are the diner’s choices for the sandwich. |
+| KIT-REQ-017<br>Deferred | The kitchen shall serve the sandwich cold. | Make it a cold deli sandwich. | The diner chose cold when offered a hot or cold lunch. |
+| KIT-REQ-018<br>Deferred | The sandwich shall arrive cut diagonally from corner to corner into two triangular halves. | The two triangles are ready to eat. | The diner chose a diagonal cut over a straight cut or a whole sandwich. |
+| KIT-REQ-019<br>Deferred | The plate shall include one helping of sea-salted kettle chips. | Serve a portion of kettle chips alongside the sandwich. | The cook chose a crunchy side to go with the creamy filling. |
+| KIT-REQ-020<br>Deferred | The plate shall include one dill pickle spear. | Put a single lengthwise spear on the side. | The cook chose a tart contrast to the avocado and Havarti. |
+| KIT-REQ-021<br>Deferred | The diner shall see the plate on a green tablecloth. | The green cloth should be visible around the plate. | The diner specifically chose where to eat lunch. |
+| KIT-REQ-022<br>Deferred | The three-dimensional lunch shall look lifelike from different viewing angles. | The sandwich and sides should look convincing as the diner looks around. | The diner wants the same realism as the house breakfast. |
+| KIT-REQ-023<br>Deferred | The diner shall be able to choose bites from either sandwich half, the chips and the pickle in any order. | Start with a chip, the pickle or either triangle and switch freely. | A diner should be able to eat everything they ordered at their own pace. |
+| KIT-REQ-024<br>Deferred | When a bite leaves part of a sandwich half, the new edge shall show the bread and filling at the chosen spot. | See inside the triangle after a partial bite. | A missing chunk should reveal the inside of the food. |
+| KIT-REQ-025<br>Deferred | The diner shall be able to finish the entire lunch and leave an empty plate. | Every remaining piece can be finished, even the last chip. | An untouched side belongs to the meal and tiny scraps must never strand the diner. |
+| KIT-REQ-026<br>Deferred | The kitchen shall provide no seconds of any item during this lunch. | No refills of the sandwich, chips or pickle during the meal. | The diner declined seconds for this order. |
+| KIT-REQ-027<br>Deferred | The diner shall be able to eat the saved lunch without a network connection. | Take lunch along and finish it offline. | The kitchen’s portable meals should work away from the site. |
+| KIT-REQ-028<br>Deferred | The diner shall be able to inspect a partly eaten lunch without changing the remaining portion. | Look around or reset the view and keep the same food. | The diner may pause to inspect a cut or decide what to eat next. |
+
+The kitchen keeps the existing maple serving and its seconds. Reuse the handover expectations in KIT-REQ-010 and KIT-REQ-011 for lunch. The [serving path and handling of a reopened meal](ARCHITECTURE.md#s6--lunch-options) are open. No earlier test proves a lunch outcome.
+
 ## S5 · Honey order
 
 **Deferred · 18 December 2026.** The diner chose the food and set the [portion limit](CONSTRAINTS.md#portion-limit), then paused before cooking. Deferred means the work is on hold. No honey meal is available. The diner was alone for this order.
@@ -42,6 +64,8 @@ The diner asked for lifelike Three.js food, a seat on GitHub Pages, a way to eat
 For the maple meal, edible targets include pancakes, syrup and garnishes. Scattered decoration, loose crumbs and the plate are excluded. A hit on a garnish takes the whole registered group. [The recipe](RECIPE.md) describes nearby toppings and the current cut. A particular cut radius, a single-file build and the threshold for clearing scraps are [design choices](ARCHITECTURE.md). A saved edition opens fresh. The current serving keeps no progress across page loads.
 
 ## Decision history
+
+**18 December 2026 · S6.** A request for a different meal added KIT-REQ-016 through KIT-REQ-028. The diner chose a cold sandwich, its ingredients, cut, setting and no seconds. The kitchen carried forward lifelike 3D food, interactive eating with visible bite marks and offline use. The new order leaves S5 on hold and preserves the original maple promises.
 
 On 18 December 2026 the initial house order changed to honey already on top with no syrup. KIT-REQ-012 through KIT-REQ-015 record that order separately. KIT-REQ-008 and T008 still describe the maple experience. Any change for other diners needs a separate decision.
 

@@ -6,7 +6,7 @@ Start with [the menu and story](README.md) and [current work](ROADMAP.md). [The 
 2. Read the affected [scenarios](CONOPS.md), [limits](CONSTRAINTS.md), [audience](AUDIENCE.md) and [voice](VOICE.md). Follow the [promises](REQUIREMENTS.md) into the [architecture](ARCHITECTURE.md), [recipe](RECIPE.md) and [evidence](VERIFICATION.md).
 3. **Give every meal the same care, including a quick lunch.** Follow [the next order](ROADMAP.md#when-the-next-order-arrives). Plan before building. Reuse records that still fit. Check the result independently and keep the plan, decisions, recipe, tests and actual evidence current in the same change.
 
-**Cook to the requirements.** Read the order in [REQUIREMENTS.md](REQUIREMENTS.md) before consulting a recipe. If any preparation note conflicts with an order or constraint, pause and resolve the conflict with the diner. Another cook can choose a different technique. Check the outcome against the corresponding acceptance criteria. Rows marked **Deferred** preserve an order on hold. When work is authorized and implemented, update both tables together with design, source, checks and evidence.
+**Cook to the requirements.** Read the order in [REQUIREMENTS.md](REQUIREMENTS.md) before consulting a recipe. If any preparation note conflicts with an order or constraint, pause and resolve the conflict with the diner. Another cook can choose a different technique. Check the outcome against the corresponding acceptance criteria. Rows marked **Deferred** await implementation. Check the [roadmap](ROADMAP.md) for the stage of each order. S6 lunch planning is active. S5 honey pancakes remain on hold. When work is authorized and implemented, update both tables together with design, source, checks and evidence.
 
 ## Local checks
 

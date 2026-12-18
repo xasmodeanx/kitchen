@@ -2,9 +2,9 @@
 
 **A diner should be able to come back for the same lunch. A different cook should be able to make it.**
 
-S1–S4 describe the maple meal and its handover. [S5](#s5--honey-pancakes-on-hold) is a separate order awaiting the diner’s return.
+S1–S4 describe the maple meal and its handover. [S6](#s6--a-cold-lunch) is the next lunch in planning. [S5](#s5--honey-pancakes-on-hold) is a separate order awaiting the diner’s return.
 
-Our first plate looked ready. Then the diner tried to eat it. That moment tells us what matters here. The diner gets to choose a mouthful, see where it went, finish the meal and ask for seconds. The cook leaves enough behind for someone else to keep that experience alive.
+Our first plate looked ready. Then the diner tried to eat it. That moment tells us what matters here. The diner gets to choose a mouthful, see where it went and finish the meal. Maple diners can also ask for seconds. The cook leaves enough behind for someone else to keep that experience alive.
 
 ## S1 · Come back for lunch
 
@@ -36,7 +36,7 @@ The diner can leave the plate empty or order again. Seconds brings back all four
 
 ## S4 · Hand over the kitchen
 
-A new cook, including someone working in a later chat, may arrive with only [the repository](https://github.com/xasmodeanx/kitchen). Their first job is to establish what the diner receives. They read the [recipe](RECIPE.md), recreate the meal from the editable ingredients, compare it with the serving kept in the repository and check the live table separately. They try a bite, inspect the cut and order seconds.
+A new cook, including someone working in a later chat, may arrive with only [the repository](https://github.com/xasmodeanx/kitchen). Their first job is to establish what the diner receives. They read the [recipe](RECIPE.md), recreate the meal from the editable ingredients, compare it with the serving kept in the repository and check the live table separately. They try a bite, inspect the cut and check the finish for that dish. For maple they order seconds.
 
 **If the previous cook stopped midway.** The editable recipe, the packaged page and the live lunch can differ. Keep all three intact. Identify which version diners can reach and which changes are visible in the checkout. A fresh clone cannot reveal unpublished work on another device. If the live page cannot be checked, record that uncertainty. Follow the [recovery guide](AGENTS.md#serve-and-recover) before trying to serve anything again.
 
@@ -48,6 +48,14 @@ A solo diner in a hurry chooses the house stack with honey already on top in pla
 
 **The order is paused before cooking.** A new cook should be able to [read back the order](REQUIREMENTS.md#s5--honey-order), explain the difference between continuing breakfast and ordering at a later meal, and identify what remains undecided. Wait for the diner to resume. S1’s fresh page and S3’s refill describe maple. Neither defines a new honey meal.
 
+## S6 · A cold lunch
+
+A diner wants something different from pancakes. On a green tablecloth sits one cold turkey and avocado sandwich, cut diagonally into two triangles. The diner picked sourdough, oven-roasted turkey, Havarti, avocado and garlic aioli. The cook picked sea-salted kettle chips and a dill pickle spear. This [order](REQUIREMENTS.md#s6--turkey-and-avocado-lunch) is in planning.
+
+Imagine starting with a chip, biting into the pointed end of one half and turning the plate to see the fresh cut. The other half stays whole. The diner can put the device down and pick up where they left off while the page stays open. Finishing the sandwich still leaves any uneaten sides. Whichever food goes last, the empty plate ends this lunch without seconds.
+
+A diner with a saved copy can eat offline. What happens on reopening is [still to decide](ARCHITECTURE.md#s6--lunch-options). The cook keeps the original pancake link working for anyone who came back for maple.
+
 ## How we know
 
 | Situation | What to look for | Paired checks |
@@ -57,5 +65,6 @@ A solo diner in a hurry chooses the house stack with honey already on top in pla
 | S3 | A clean plate and a complete second serving | T007 and T008 |
 | S4 | Reproducible lunch and an accurate handover | T010 and T011 |
 | S5 · Paused | Recover the choices, limit and unresolved decisions | [T012–T015](VERIFICATION.md#s5--honey-acceptance-plan) · No serving yet |
+| S6 · Planning | Choose bites across the whole lunch, pause and finish once, including offline | [T016–T028](VERIFICATION.md#s6--lunch-acceptance-plan) · Unbuilt |
 
 The [audience](AUDIENCE.md) and [voice](VOICE.md) guides explain what each person sees or hears. The [requirements](REQUIREMENTS.md) state the promises. The [verification record](VERIFICATION.md) distinguishes tested outcomes from observations and open questions. The [constraints](CONSTRAINTS.md) explain what could prevent a diner or cook from completing the journey.

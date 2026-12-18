@@ -10,6 +10,10 @@ The [serving record](RELEASE.md) identifies the exact edible file. These entries
 | [36906ca](https://github.com/xasmodeanx/kitchen/commit/36906ca) | Diners could finally eat. Added selected bites, a keyboard route, crumbs, visible interiors, clean plate and seconds. The raised rim blocks hidden food. | Reload starts a fresh serving. Previously saved viewer copies remain inspection-only. |
 | [96feaa6](https://github.com/xasmodeanx/kitchen/commit/96feaa6) | First plate on Pages with inspection and separated layers. | An inspection-only historical baseline. |
 
+## Lunch in planning · 2026-12-18
+
+Recorded the [cold sandwich order](REQUIREMENTS.md#s6--turkey-and-avocado-lunch), one helping with both sides, and [how to check the meal](VERIFICATION.md#s6--lunch-acceptance-plan). The maple link, saved files and refill behavior are unchanged. Lunch has no build yet.
+
 ## Pending order · 2026-12-18
 
 The [honey order](REQUIREMENTS.md#s5--honey-order) remains unbuilt. The portion limit was corrected to one stack per meal. [T015](VERIFICATION.md#s5--honey-acceptance-plan) now checks a separate later meal. The served page and its optional seconds are unchanged.

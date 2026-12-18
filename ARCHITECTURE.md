@@ -1,6 +1,6 @@
-# Architecture · One table, one recipe
+# Architecture · The Kitchen
 
-Start with [who is eating and why](CONOPS.md). [The recipe](RECIPE.md) owns food quantities and assembly. This document owns the boundaries that make a change safe. Each decision below links to the promises it supports. [Verification](VERIFICATION.md) names the relevant source symbols and evidence.
+Start with [who is eating and why](CONOPS.md). D1–D5 and the interfaces below describe maple. The [recipe](RECIPE.md) owns its quantities and assembly. This document owns the boundaries that make a change safe. Each decision below links to the promises it supports. [Verification](VERIFICATION.md) names the relevant source symbols and evidence.
 
 ## D1 · Present the plate
 
@@ -51,6 +51,20 @@ Persisting progress could suit a different use case. It would change what the ne
 | Published | Pages serves `index.html` from public main. | Compare a separate download and exercise the live URL. Neither a Git receipt nor a local comparison verifies delivery. |
 
 One file can travel offline and avoids mixed script versions. Keeping it tracked duplicates the editable inputs and creates drift risk. The [release procedure](RELEASE.md) checks that boundary. External symbol references keep the verified source and serving byte-identical, without a comment-stripping build step.
+
+## S6 · Lunch options
+
+**Proposed for the [sandwich order](REQUIREMENTS.md#s6--turkey-and-avocado-lunch).** Keep maple at its present address. No lunch design has been adopted.
+
+**Getting to lunch · KIT-REQ-027, KIT-REQ-010, KIT-REQ-011.** Recommend a separate self-contained lunch file with a direct link from the README. A diner can save just lunch. A cook has a second file to build and compare. A chooser inside the current page would make lunch easier to discover there, but would change the existing entry point and put both meals in one download. Keep the default maple build and comparison intact. If separate files are chosen, give [the builder](build.cjs) an explicit lunch input and output, reuse the bundled renderer, fonts and licenses, and check each output against its own source.
+
+**Setting the table · KIT-REQ-016, KIT-REQ-017, KIT-REQ-018, KIT-REQ-019, KIT-REQ-020, KIT-REQ-021, KIT-REQ-022.** Try a white ceramic plate on woven green cloth. Angle the two cut faces toward the diner, far enough apart to read the bread, folded turkey and avocado. Leave the sides in reach. Check the green cloth around the plate in portrait and the contrast of controls in landscape. Plate material, weave and arrangement are suggestions.
+
+**Choosing a bite · KIT-REQ-023, KIT-REQ-024, KIT-REQ-028.** The [current meal](src/bites.js) samples a circular stack and removes nearby garnishes. Treating sides as garnishes could erase an untouched chip. Instead, try identifying the nearest visible item and hit point before cutting. Let each triangle own its cuts through bread and filling. Try whole chips individually and successive bites along the spear. Compare the result against each shape, including corners and overlapping cuts. Keep the rim as a blocker. A miss between halves does nothing. Only an explicit automatic bite should select another target. Reuse D2 gestures where they fit. Keep maple layer separation specific to pancakes.
+
+**Knowing when to stop · KIT-REQ-025, KIT-REQ-026.** Today the field's remaining fraction can clear the stack and all garnishes. The [viewer](src/kitchen.js) then maps the primary action to `meal.serve()`. For lunch, let the meal report completion only when both halves and all sides are gone. Have the viewer guard the completed action even on rapid keyboard input, then reconcile focus, description, hint and status with the empty plate. Keep maple's refill path. Check [T025 and T026](VERIFICATION.md#s6--lunch-acceptance-plan) with a side left until last.
+
+**Coming back.** Recommend keeping progress in the open page for simplicity. A fresh lunch on reopening would lose a partial plate. Resuming across loads would require a way to recognize the plate and handle missing or unavailable saved progress. Ask what the diner intends before choosing either behavior. The portion rule alone settles neither case.
 
 ## S5 · Open design questions
 

@@ -14,4 +14,6 @@ Use the [operating scenarios](CONOPS.md) to identify the people affected by a ch
 
 **[S5 · Order on hold](CONOPS.md#s5--honey-pancakes-on-hold).** One diner was alone and in a hurry for this visit. Neither circumstance applies automatically to later visits. For this diner the allowance is one stack per meal. Someone coming back to finish a meal has already received its stack. The same person can order again at a later meal. Other diners have made no such choice. A future cook needs the [actual order](REQUIREMENTS.md#s5--honey-order) before consulting preparation notes.
 
+**[S6 · Lunch in planning](CONOPS.md#s6--a-cold-lunch).** The diner may be looking at a small screen, relying on spoken feedback or opening a saved file away from the kitchen. A person watching can see the pickle still on the plate after both triangles are gone. A listener needs to know lunch can continue too. A recipient of the file needs the dish to work offline. How reopening affects progress remains open.
+
 When adding a meal, check who else might see it, who acts, who only observes, what survives an interruption and what a recipient of a detached copy will infer. Preserve the distinction between observed behavior and an audience assumption.
