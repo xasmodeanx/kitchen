@@ -54,7 +54,9 @@ One file can travel offline and avoids mixed script versions. Keeping it tracked
 
 ## S5 · Open design questions
 
-No design has been selected for the [honey order](REQUIREMENTS.md#s5--honey-order). The [portion limit](CONSTRAINTS.md#portion-limit) takes priority over reusing D4. A cook can honor a personal limit when taking an order. Removing the refill button alone would still allow fresh servings on reload. The current offline file has no shared history. Discuss how to recognize an unfinished serving before considering any change to data collection or storage.
+No design has been selected for the [honey order](REQUIREMENTS.md#s5--honey-order). D4 describes maple. Its viewer calls `meal.serve()` on the empty plate’s primary action. A fresh load initializes another full plate. Neither event establishes the diner's intent for S5.
+
+The [one-stack limit](CONSTRAINTS.md#portion-limit) applies within each meal. A cook could take a separate order for the next meal. A page could instead offer an explicit way to start a new meal. The second option needs a clear distinction between returning to a partial plate and starting again. No interface, persistence or identity mechanism has been chosen. A lifetime count would reject valid later orders.
 
 Keeping both toppings available preserves the original meal and adds another version to maintain. Replacing maple could change what an existing link delivers. Menu placement is undecided. Keep that link intact while the order is paused.
 

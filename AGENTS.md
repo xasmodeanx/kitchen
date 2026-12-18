@@ -27,7 +27,7 @@ Open `src/index.html` to try the editable version. Run `node build.cjs` to write
 
 | What changed | Update and check |
 | --- | --- |
-| Ingredients, scale, appearance or cutting | Update the recipe and affected design, tests and visual criteria. Inspect a whole serving, overlapping cuts, the empty plate and seconds. |
+| Ingredients, scale, appearance or cutting | Update the recipe and affected design, tests and visual criteria. Inspect a whole serving, overlapping cuts, the empty plate and the agreed finish. Test seconds for maple. Use T015 for the honey order if it resumes. |
 | Controls, audience, interruptions or recovery | Start with the matching scenario. Reconcile the guides, README, design and checks. Try touch, keyboard and the affected failure path. |
 | Purpose, limits or promised outcome | Agree on the change first. Preserve the ID for the same need, add a new ID for a different one and pair each with a check. Preserve the prior decision and reason. |
 | Tooling, library or hosting | Follow [sustainment](SUSTAINMENT.md). Verify the clean build, offline replay and served bytes. |

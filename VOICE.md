@@ -12,7 +12,7 @@ The cook is a warm host. Let the plate carry the joke. Use short, literal action
 | S3 · Last bite | **Seconds?** replaces **Take a bite** on the same control. The empty plate and changed description mark completion. | Offering seconds earlier would make it unclear whether another bite discards the remainder. Keep focus usable as actions change. |
 | S4 · Handing over | The README can tell the story. Operational guidance names the exact action, observed result and limits. | Keep private conversation and process out of the public copy. Distinguish a successful local build from a verified serving. |
 
-**[S5 · Order on hold](CONOPS.md#s5--honey-pancakes-on-hold).** Keep the readback brief and use the diner's words. Offer suggestions as choices. Ask one question at a time and carry forward settled answers. If work resumes, check that the dish description and accessible text both identify honey. Check that the finish message, focus and announcement respect the [portion limit](CONSTRAINTS.md#portion-limit) and let the diner finish without an invitation to order seconds.
+**[S5 · Order on hold](CONOPS.md#s5--honey-pancakes-on-hold).** Keep the readback brief and use the diner's words. Offer suggestions as choices. Ask one question at a time and carry forward settled answers. If work resumes, check that the dish description and accessible text both identify honey. Make it clear when the [one-stack meal](CONSTRAINTS.md#portion-limit) is finished. A separate meal can have a fresh stack. Check what the primary control, description, canvas label and announcement each suggest and where focus lands. In short landscape, the description can disappear. The final words and controls remain open.
 
 ## Listen as well as look
 
@@ -22,4 +22,4 @@ The [entry page](src/index.html) supplies the initial description. [The viewer](
 
 ## Review the next dish
 
-Show a reader the actual experience without an explanation. Ask what happened, what they would do next and what they expect to survive a reset. Follow the whole journey through interruptions and seconds. Try the [browser plans](tests/qa-browser/README.md) with and without motion. Record where an interpretation came from and whether the reader had prior cues. The quoted labels above describe this meal. Suggested counterexamples are editorial guidance.
+Show a reader the actual experience without an explanation. Ask what happened, what they would do next and what they expect to survive a reset. Follow the diner through an interruption and the agreed finish. Check seconds for maple. For honey, [T015](VERIFICATION.md#s5--honey-acceptance-plan) covers continuing the meal and ordering at a separate later meal. Try the [browser plans](tests/qa-browser/README.md) with and without motion. Record where an interpretation came from and whether the reader had prior cues. The quoted labels above describe this meal. Suggested counterexamples are editorial guidance.

@@ -2,6 +2,8 @@
 
 **A diner should be able to come back for the same lunch. A different cook should be able to make it.**
 
+S1–S4 describe the maple meal and its handover. [S5](#s5--honey-pancakes-on-hold) is a separate order awaiting the diner’s return.
+
 Our first plate looked ready. Then the diner tried to eat it. That moment tells us what matters here. The diner gets to choose a mouthful, see where it went, finish the meal and ask for seconds. The cook leaves enough behind for someone else to keep that experience alive.
 
 ## S1 · Come back for lunch
@@ -42,7 +44,9 @@ The handover succeeds when a cook can reproduce the served meal and explain the 
 
 ## S5 · Honey pancakes on hold
 
-A solo diner in a hurry chooses the house stack with honey already on top in place of maple syrup. Location is unimportant for this visit. The diner can eat at most one stack, ever, and leaves before cooking begins. A later cook should be able to [read back the requirements](REQUIREMENTS.md#s5--honey-order) without asking the diner to choose again. Resume only when the diner returns. An interrupted plate and a new serving mean different things. The effect on S1 and S3 remains open.
+A solo diner in a hurry chooses the house stack with honey already on top in place of maple syrup. Location is unimportant for this visit. The diner can eat at most **one stack per meal**. A pause halfway through breakfast leaves the same meal in progress. Finishing it ends that meal without seconds. The diner can order another stack at a later meal.
+
+**The order is paused before cooking.** A new cook should be able to [read back the order](REQUIREMENTS.md#s5--honey-order), explain the difference between continuing breakfast and ordering at a later meal, and identify what remains undecided. Wait for the diner to resume. S1’s fresh page and S3’s refill describe maple. Neither defines a new honey meal.
 
 ## How we know
 

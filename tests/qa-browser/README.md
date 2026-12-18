@@ -1,5 +1,7 @@
 # Browser checks
 
+The current plans exercise the **maple** serving. Both the completion and refill checks in the first runner expect the maple finish. The [honey checks](../../VERIFICATION.md#s5--honey-acceptance-plan) are deferred.
+
 Run locally from the repository root. The page has no test dependencies. The optional runners need Node, Playwright available to `require('playwright')` and Chromium. The reference run used Node 24.22.3, Playwright 1.62.1 and Chrome 159.0.8154.58 on Linux with software WebGL. Set `CHROME_PATH` to a local Chrome executable when needed. Use a short writable temporary path if Chrome reports a socket error. No hosted jobs are needed.
 
 | Plan | What it covers |

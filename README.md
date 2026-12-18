@@ -4,7 +4,7 @@
 
 Four pancakes, two pats of butter, blueberries, mint and maple syrup. You can turn the plate, lift the pancakes apart, and eat the whole stack. Seconds are on the house.
 
-**Save an offline copy.** Download [the single HTML file](https://raw.githubusercontent.com/xasmodeanx/kitchen/main/index.html) and open it in a WebGL browser. Keep the file anywhere. Its scripts, fonts and textures work offline. Each new page load starts with a full plate.
+**Save an offline copy.** Download [the single HTML file](https://raw.githubusercontent.com/xasmodeanx/kitchen/main/index.html) and open it in a WebGL browser. Keep the file anywhere. Its scripts, fonts and textures work offline. Each new page load starts with a full plate of maple pancakes.
 
 | When you want to… | At the table |
 | --- | --- |
@@ -26,7 +26,7 @@ That was how we discovered the difference between a beautiful stack and lunch. W
 
 ### Back in the kitchen
 
-- **Returning to cook?** The [honey order](REQUIREMENTS.md#s5--honey-order) is on hold. Read the [current plan](ROADMAP.md), [working instructions](AGENTS.md) and [change history](CHANGELOG.md).
+- **Returning to cook?** The [honey order](REQUIREMENTS.md#s5--honey-order) is on hold. Its limit of one stack per meal applies to that order. Read the [current plan](ROADMAP.md), [working instructions](AGENTS.md) and [change history](CHANGELOG.md).
 - [Concept of Operations](CONOPS.md) follows the diner and the cook. [Audience](AUDIENCE.md) and [voice](VOICE.md) explain who sees what and how the table responds.
 - [Recipe 01](RECIPE.md) gives the ingredients and method. [Architecture](ARCHITECTURE.md) explains the design and trade-offs.
 - [Promises](REQUIREMENTS.md), [limits](CONSTRAINTS.md) and [evidence](VERIFICATION.md) lead to the [browser checks](tests/qa-browser/README.md).

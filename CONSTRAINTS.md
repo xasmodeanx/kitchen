@@ -10,9 +10,9 @@ These limits apply to the [operational scenarios](CONOPS.md). Review them when t
 
 ## Portion limit
 
-**KIT-CON-04 · S5 only · 18 December 2026.** The diner set a maximum of one stack of pancakes, ever. This applies to that diner across visits. It is independent of today's party size. The house stack contains four pancakes. Only the diner can revise this limit.
+**KIT-CON-04 · S5 only · 18 December 2026.** The diner clarified a maximum of **one stack per meal**. For this diner a stack contains four pancakes. Continuing the same meal does not allow a refill. A separate later meal has its own allowance. The limit is independent of party size.
 
-[**KIT-REQ-015**](REQUIREMENTS.md#s5--honey-order) carries the limit into the order. Recheck it before applying the S3 refill or the S1 fresh start after a reload, interruption, device change or offline reopening. The current page cannot distinguish returning diners. Until the service decision is resolved, keep S5 on hold. See [T015](VERIFICATION.md#s5--honey-acceptance-plan).
+[**KIT-REQ-015**](REQUIREMENTS.md#s5--honey-order) carries the limit into the order. Recheck the finish and return paths if the diner changes the limit or the meaning of a new meal. A reload, a different device or an offline copy alone tells us nothing about whether the diner means to continue or start again. [T015](VERIFICATION.md#s5--honey-acceptance-plan) covers both intentions.
 
 ## Packaging and dependencies
 

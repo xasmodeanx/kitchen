@@ -11,15 +11,15 @@
 | KIT-REQ-012<br>Deferred | The dish shall include a stack of four buttermilk pancakes with two pats of salted butter, blueberries and mint. | Keep the house stack and its garnishes. | The diner chose the house pancakes and changed the topping. |
 | KIT-REQ-013<br>Deferred | The stack shall have honey on top when first presented to the diner. | Serve it ready to eat with the honey already on it. | The diner chose this over pouring honey at the table. |
 | KIT-REQ-014<br>Deferred | The serving shall contain no syrup. | Leave syrup off the pancakes and the plate. | Honey replaces the original maple syrup completely. |
-| KIT-REQ-015<br>Deferred | The kitchen shall serve this diner at most one stack of pancakes, ever. | One stack of four pancakes is the total limit for this diner. There are no seconds. | The diner cannot eat a second stack. A new visit does not renew that allowance. |
+| KIT-REQ-015<br>Deferred | The kitchen shall serve this diner at most one stack of pancakes per meal. | No seconds during the same meal. The diner can order a stack at a later meal. | The diner has room for one stack at a time. |
 
-The existing lifelike presentation, Pages access, deliberate bites, visible cuts, topping removal, crumbs, empty plate, inspection and maintainability still matter. Apply KIT-REQ-001 through KIT-REQ-007 and KIT-REQ-009 through KIT-REQ-011 to S5 if work resumes. Do not inherit the refill in KIT-REQ-008 for this order.
+If S5 resumes, retain the lifelike plate (KIT-REQ-001), Pages access (KIT-REQ-002), chosen bites (KIT-REQ-003), visible cuts (KIT-REQ-004), topping removal (KIT-REQ-005), crumbs (KIT-REQ-006), empty plate (KIT-REQ-007), inspection (KIT-REQ-009), reproducibility (KIT-REQ-010) and current records (KIT-REQ-011). KIT-REQ-015 governs the portion in place of the maple refill in KIT-REQ-008.
 
-**Open decision.** The limit is settled. How to honor it on a return visit is open. Clarify whether this is a service instruction or the page must prevent another serving. Distinguish resuming an unfinished plate from receiving a second one. Keep the [menu and design options](ARCHITECTURE.md#s5--open-design-questions) open. The published dish remains unchanged.
+**Scope of the limit.** Continuing the same meal after an interruption counts the original stack. A separately requested later meal starts its own count. How the diner communicates that choice and where honey belongs on the menu are [open design questions](ARCHITECTURE.md#s5--open-design-questions).
 
 ## S1–S4 · Served maple pancakes
 
- The diner asked for lifelike Three.js food, a seat on GitHub Pages, a way to eat and a recipe another cook can maintain. The house recipe offers optional seconds. The original inspection-only plate is preserved in history. See [operational scenarios](CONOPS.md), [recipe and design](RECIPE.md), [limits](CONSTRAINTS.md) and [paired checks](VERIFICATION.md).
+The diner asked for lifelike Three.js food, a seat on GitHub Pages, a way to eat and a recipe another cook can maintain. The house recipe offers optional seconds. The original inspection-only plate is preserved in history. See [operational scenarios](CONOPS.md), [recipe and design](RECIPE.md), [limits](CONSTRAINTS.md) and [paired checks](VERIFICATION.md).
 
 | ID | Requirement | In plain English | Why it matters |
 | --- | --- | --- | --- |
@@ -27,8 +27,8 @@ The existing lifelike presentation, Pages access, deliberate bites, visible cuts
 | KIT-REQ-002 | The diner shall be able to open the meal on GitHub Pages. | Follow a link to the table. | This is the agreed place to return for lunch. |
 | KIT-REQ-003 | A tap or click on an edible part of the dish shall take a bite at the selected location. | Choose your own mouthful. | A display alone left the diner hungry. |
 | KIT-REQ-004 | The remaining pancakes shall show their interior along the edge of a bite. | Inspect the crumb where food was removed. | A flat cutout breaks the illusion. |
-| KIT-REQ-005 | A bite shall remove the selected garnish and any glaze covering the bitten area. | The toppings go with the bite. | Floating glaze or fruit spoils the effect. |
-| KIT-REQ-006 | A bite before the last shall leave crumbs on the plate. | Each mouthful leaves a few traces. | The diner asked for a visible consequence. |
+| KIT-REQ-005 | A bite shall remove all affected toppings (the selected garnish group and any glaze covering the bitten area). | The selected garnish and the glaze covering the bitten area go with the bite. | Floating glaze or fruit spoils the effect. |
+| KIT-REQ-006 | A bite before the last shall leave crumbs on the plate. | Each mouthful leaves a few traces. | Crumbs make the result of a bite visible. |
 | KIT-REQ-007 | The diner shall be able to finish the meal with an empty plate. | Clear the last scraps too. | Tiny leftovers should never prevent completion. |
 | KIT-REQ-008 | The diner shall be able to request a full new serving after finishing. | Choose seconds at the empty plate. | The meal is meant to be repeatable. |
 | KIT-REQ-009 | The diner shall be able to inspect a partly eaten serving without changing how much remains. | Looking around preserves your bites. | A gesture meant to inspect the plate should not eat it. |
@@ -39,18 +39,21 @@ The existing lifelike presentation, Pages access, deliberate bites, visible cuts
 
 [CONOPS](CONOPS.md) gives the operating context. S1 covers recognition and access, S2 covers choosing and inspecting, S3 covers finishing and seconds, and S4 covers the next cook. The diner asked for lifelike food on Pages, eating, repeat visits and a maintainable recipe. The specific experience of a cut, its toppings and crumbs are ways the first meal made eating visible. T001 uses [visual criteria](tests/qa-browser/dining/QA_PLAN.md) and a reviewer’s judgment. No pixel threshold establishes realism.
 
-For this meal, edible targets include pancakes, syrup and garnishes. Scattered decoration, loose crumbs and the plate are excluded. A hit on a garnish takes the whole registered group. [The recipe](RECIPE.md) describes nearby toppings and the current cut. A particular cut radius, a single-file build and the threshold for clearing scraps are [design choices](ARCHITECTURE.md). A saved edition opens fresh. The current serving keeps no progress across page loads.
+For the maple meal, edible targets include pancakes, syrup and garnishes. Scattered decoration, loose crumbs and the plate are excluded. A hit on a garnish takes the whole registered group. [The recipe](RECIPE.md) describes nearby toppings and the current cut. A particular cut radius, a single-file build and the threshold for clearing scraps are [design choices](ARCHITECTURE.md). A saved edition opens fresh. The current serving keeps no progress across page loads.
 
 ## Decision history
 
-On 18 December 2026 the initial house order changed to honey already on top with no syrup. The diner then set a one-stack maximum. KIT-REQ-012 through KIT-REQ-015 record that order separately. KIT-REQ-008 and T008 still describe the maple experience. Any change for other diners needs a separate decision.
+On 18 December 2026 the initial house order changed to honey already on top with no syrup. KIT-REQ-012 through KIT-REQ-015 record that order separately. KIT-REQ-008 and T008 still describe the maple experience. Any change for other diners needs a separate decision.
+
+**Correction · 18 December 2026.** At `59df6b3`, KIT-REQ-015 read “The kitchen shall serve this diner at most one stack of pancakes, ever.” That was the cook’s interpretation. The diner clarified **per meal**. The same ID, KIT-CON-04 and T015 now use the meal as the unit. The earlier lifetime interpretation and its test are superseded. No honey test had run.
 
 The inspection-only plate at `96feaa6` did not meet the later request to eat. The edible serving at `36906ca` superseded that experience. The eleven promises were first recorded at `049a08e`. The four scenarios at `73d9ba6` made their context explicit.
 
-The documentation review on 2026-12-18 kept all eleven IDs. These clarifications preserve the served behavior and make the acceptance questions more precise.
+The original eleven maple IDs remain in use. These clarifications preserve the served behavior and make the acceptance questions more precise.
 
 - KIT-REQ-003 previously read “A tap or click on visible food shall take a bite at the selected location.” The new wording distinguishes edible targets from decoration. The near rim can block a hidden target.
 - KIT-REQ-005 previously read “A bite shall remove the toppings it takes in.” The revision identifies what to look for on direct garnish and glaze cuts. Check nearby fruit and untouched toppings separately in T005.
+- KIT-REQ-005 at `59df6b3` read “A bite shall remove the selected garnish and any glaze covering the bitten area.” The current wording makes the whole garnish group explicit. T005 still checks both effects.
 - KIT-REQ-011 retains its original wording. T011 checks the plan, recipe and evidence against the meal as well as what a new cook can establish from the records. The [maintenance instructions](AGENTS.md) apply to every meal.
 
 Keep the same ID when clarifying the same outcome. Record previous wording, decision, reason and affected checks. For a new need allocate a fresh ID. Keep a retired or superseded ID in history with the decision and replacement, if any. Obtain agreement before losing an existing capability.

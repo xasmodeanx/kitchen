@@ -1,6 +1,6 @@
 # Recipe 01 · Buttermilk pancakes
 
-- **Yield** · One interactive plate, unlimited refills
+- **Yield** · One interactive maple plate, unlimited refills
 - **Equipment** · A WebGL browser to eat, Node.js to reassemble the page
 - **Units** · Three.js scene units, with Y up and the plate centered on the XZ plane
 
@@ -29,7 +29,7 @@
 
 The model uses real geometry so a diner can turn the plate and inspect a cut from above or below the top layer. A horizontal bite field avoids repeatedly subtracting complex meshes. The trade-off is a vertical cut through every layer, even in the separated view. A slanted utensil or independently moving food would need a new cutting design. Syrup is a shaped surface, so it does not flow into a fresh cut.
 
-For another upright dish, reuse the field and gesture handling only if a through-cut makes sense. Supply the new profile, portion scale, toppings, objects that block a tap and an interior builder. The current adapter still assumes pancake dimensions. No second dish is planned.
+For another upright dish, reuse the field and gesture handling only if a through-cut makes sense. Supply the new profile, portion scale, toppings, objects that block a tap and an interior builder. The current adapter still assumes pancake dimensions. The [honey order](REQUIREMENTS.md#s5--honey-order) is paused. Its portion limit differs from this recipe.
 
 ## How the pieces fit
 
