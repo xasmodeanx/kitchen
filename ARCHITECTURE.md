@@ -52,6 +52,14 @@ Persisting progress could suit a different use case. It would change what the ne
 
 One file can travel offline and avoids mixed script versions. Keeping it tracked duplicates the editable inputs and creates drift risk. The [release procedure](RELEASE.md) checks that boundary. External symbol references keep the verified source and serving byte-identical, without a comment-stripping build step.
 
+## S5 · Open design questions
+
+No design has been selected for the [honey order](REQUIREMENTS.md#s5--honey-order). The [portion limit](CONSTRAINTS.md#portion-limit) takes priority over reusing D4. A cook can honor a personal limit when taking an order. Removing the refill button alone would still allow fresh servings on reload. The current offline file has no shared history. Discuss how to recognize an unfinished serving before considering any change to data collection or storage.
+
+Keeping both toppings available preserves the original meal and adds another version to maintain. Replacing maple could change what an existing link delivers. Menu placement is undecided. Keep that link intact while the order is paused.
+
+Golden wildflower honey, translucent ribbons, rounded drops, tiny bubbles and highlights are suggestions from the cook. Variety, quantity and appearance remain open. Any approach to D3 must account for cuts and separated layers.
+
 ## Interfaces for another cook
 
 | Call | Inputs and units | Return and effects |

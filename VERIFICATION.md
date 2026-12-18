@@ -1,8 +1,21 @@
 # Evidence for the kitchen
 
-The [requirements](REQUIREMENTS.md) state what the diner and the next cook need. Each row links the [operating situation](CONOPS.md), a [design decision](ARCHITECTURE.md), implementation symbols, an exercise and a result. The [plan index](tests/qa-browser/README.md) separates automated checks from visual and manual work.
+The [requirements](REQUIREMENTS.md) state what the diner and the next cook need. Each implemented row links the [operating situation](CONOPS.md), a [design decision](ARCHITECTURE.md), implementation symbols, an exercise and a result. The [plan index](tests/qa-browser/README.md) separates automated checks from visual and manual work.
 
-## Acceptance and traceability
+## S5 · Honey acceptance plan
+
+These [S5](CONOPS.md#s5--honey-pancakes-on-hold) checks follow the [order requirements](REQUIREMENTS.md#s5--honey-order). The work is on hold. No maple result counts as evidence for honey.
+
+| ID | Scenario and design | Implementation | Check and expected outcome | Evidence and result |
+| --- | --- | --- | --- | --- |
+| KIT-REQ-012<br>Deferred | S5 · House stack | Unbuilt | **T012** Inspect all sides and count four buttermilk pancakes in one stack, two pats of salted butter, blueberries and mint. Confirm ingredient identities against the dish description. | Not run. |
+| KIT-REQ-013<br>Deferred | S5 · Arrival | Unbuilt | **T013** Open the dish without interacting. Honey is visible on top from the first serving. Confirm the visible and accessible descriptions identify honey. | Not run. |
+| KIT-REQ-014<br>Deferred | S5 · Exclusion | Unbuilt | **T014** Inspect the complete ingredient list and plate, including the sides and pools, before and after restacking. No syrup appears anywhere in the serving. | Not run. |
+| KIT-REQ-015<br>Deferred | S5 · Portion limit | Unbuilt | **T015** Follow this diner through an interruption, finishing and a later visit. Count distinct stacks served across the journey. At most one in total. | Not run. |
+
+T015 depends on agreement about how to handle a return. If cooking resumes, check the shared requirements on the actual honey dish. For Pages access, use the reachability and download checks from T002. End the S5 visit with T015 in place of the maple refill step. Include cuts through the topping, layer inspection and reset. Review the final action, focus and announcement. If the page must enforce the limit, agree on cases for reload, offline copies, new devices and shared screens before claiming coverage. A single session cannot establish the lifetime result.
+
+## S1–S4 · Maple acceptance and traceability
 
 | ID | Scenario and design | Implementation | Check and expected outcome | Evidence and result |
 | --- | --- | --- | --- | --- |

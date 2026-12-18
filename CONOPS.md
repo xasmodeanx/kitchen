@@ -40,6 +40,10 @@ A new cook, including someone working in a later chat, may arrive with only [the
 
 The handover succeeds when a cook can reproduce the served meal and explain the evidence without the original conversation. If versions disagree, leave the discrepancy and the next safe check visible until they agree. A later change carries its updated recipe and checks with it.
 
+## S5 · Honey pancakes on hold
+
+A solo diner in a hurry chooses the house stack with honey already on top in place of maple syrup. Location is unimportant for this visit. The diner can eat at most one stack, ever, and leaves before cooking begins. A later cook should be able to [read back the requirements](REQUIREMENTS.md#s5--honey-order) without asking the diner to choose again. Resume only when the diner returns. An interrupted plate and a new serving mean different things. The effect on S1 and S3 remains open.
+
 ## How we know
 
 | Situation | What to look for | Paired checks |
@@ -48,5 +52,6 @@ The handover succeeds when a cook can reproduce the served meal and explain the 
 | S2 | Intentional bites, visible consequences and inspection without losing food | T003–T006 and T009 |
 | S3 | A clean plate and a complete second serving | T007 and T008 |
 | S4 | Reproducible lunch and an accurate handover | T010 and T011 |
+| S5 · Paused | Recover the choices, limit and unresolved decisions | [T012–T015](VERIFICATION.md#s5--honey-acceptance-plan) · No serving yet |
 
 The [audience](AUDIENCE.md) and [voice](VOICE.md) guides explain what each person sees or hears. The [requirements](REQUIREMENTS.md) state the promises. The [verification record](VERIFICATION.md) distinguishes tested outcomes from observations and open questions. The [constraints](CONSTRAINTS.md) explain what could prevent a diner or cook from completing the journey.

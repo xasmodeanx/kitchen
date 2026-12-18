@@ -1,6 +1,25 @@
 # What makes this lunch
 
-The diner asked for lifelike Three.js food, a seat on GitHub Pages, a way to eat and come back for seconds, and a recipe another cook can maintain. The original inspection-only plate is preserved in history. See [operational scenarios](CONOPS.md), [recipe and design](RECIPE.md), [limits](CONSTRAINTS.md) and [paired checks](VERIFICATION.md).
+**Start with the order.** Use the applicable requirements and their [acceptance checks](VERIFICATION.md) to decide whether a meal meets the diner's needs. The [recipe](RECIPE.md) describes one way to make the maple serving. Other cooks can choose a different method.
+
+## S5 · Honey order
+
+**Deferred · 18 December 2026.** The diner chose the food and set the [portion limit](CONSTRAINTS.md#portion-limit), then paused before cooking. Deferred means the work is on hold. No honey meal is available. The diner was alone for this order.
+
+| ID | Requirement | In plain English | Why it matters |
+| --- | --- | --- | --- |
+| KIT-REQ-012<br>Deferred | The dish shall include a stack of four buttermilk pancakes with two pats of salted butter, blueberries and mint. | Keep the house stack and its garnishes. | The diner chose the house pancakes and changed the topping. |
+| KIT-REQ-013<br>Deferred | The stack shall have honey on top when first presented to the diner. | Serve it ready to eat with the honey already on it. | The diner chose this over pouring honey at the table. |
+| KIT-REQ-014<br>Deferred | The serving shall contain no syrup. | Leave syrup off the pancakes and the plate. | Honey replaces the original maple syrup completely. |
+| KIT-REQ-015<br>Deferred | The kitchen shall serve this diner at most one stack of pancakes, ever. | One stack of four pancakes is the total limit for this diner. There are no seconds. | The diner cannot eat a second stack. A new visit does not renew that allowance. |
+
+The existing lifelike presentation, Pages access, deliberate bites, visible cuts, topping removal, crumbs, empty plate, inspection and maintainability still matter. Apply KIT-REQ-001 through KIT-REQ-007 and KIT-REQ-009 through KIT-REQ-011 to S5 if work resumes. Do not inherit the refill in KIT-REQ-008 for this order.
+
+**Open decision.** The limit is settled. How to honor it on a return visit is open. Clarify whether this is a service instruction or the page must prevent another serving. Distinguish resuming an unfinished plate from receiving a second one. Keep the [menu and design options](ARCHITECTURE.md#s5--open-design-questions) open. The published dish remains unchanged.
+
+## S1–S4 · Served maple pancakes
+
+ The diner asked for lifelike Three.js food, a seat on GitHub Pages, a way to eat and a recipe another cook can maintain. The house recipe offers optional seconds. The original inspection-only plate is preserved in history. See [operational scenarios](CONOPS.md), [recipe and design](RECIPE.md), [limits](CONSTRAINTS.md) and [paired checks](VERIFICATION.md).
 
 | ID | Requirement | In plain English | Why it matters |
 | --- | --- | --- | --- |
@@ -20,9 +39,11 @@ The diner asked for lifelike Three.js food, a seat on GitHub Pages, a way to eat
 
 [CONOPS](CONOPS.md) gives the operating context. S1 covers recognition and access, S2 covers choosing and inspecting, S3 covers finishing and seconds, and S4 covers the next cook. The diner asked for lifelike food on Pages, eating, repeat visits and a maintainable recipe. The specific experience of a cut, its toppings and crumbs are ways the first meal made eating visible. T001 uses [visual criteria](tests/qa-browser/dining/QA_PLAN.md) and a reviewer’s judgment. No pixel threshold establishes realism.
 
-For this meal, edible targets include pancakes, syrup and garnishes. Scattered decoration, loose crumbs and the plate are excluded. A hit on a garnish takes the whole registered group. [The recipe](RECIPE.md) describes nearby toppings and the current cut. A particular cut radius, a single-file build and the threshold for clearing scraps are [design choices](ARCHITECTURE.md). A saved edition opens fresh. Progress across page loads and a second dish are outside the current order.
+For this meal, edible targets include pancakes, syrup and garnishes. Scattered decoration, loose crumbs and the plate are excluded. A hit on a garnish takes the whole registered group. [The recipe](RECIPE.md) describes nearby toppings and the current cut. A particular cut radius, a single-file build and the threshold for clearing scraps are [design choices](ARCHITECTURE.md). A saved edition opens fresh. The current serving keeps no progress across page loads.
 
 ## Decision history
+
+On 18 December 2026 the initial house order changed to honey already on top with no syrup. The diner then set a one-stack maximum. KIT-REQ-012 through KIT-REQ-015 record that order separately. KIT-REQ-008 and T008 still describe the maple experience. Any change for other diners needs a separate decision.
 
 The inspection-only plate at `96feaa6` did not meet the later request to eat. The edible serving at `36906ca` superseded that experience. The eleven promises were first recorded at `049a08e`. The four scenarios at `73d9ba6` made their context explicit.
 
