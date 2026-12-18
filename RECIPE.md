@@ -33,21 +33,8 @@ For another upright dish, reuse the field and gesture handling only if a through
 
 ## How the pieces fit
 
-| Boundary | Contract and failure to watch for |
-| --- | --- |
-| [Entry](src/index.html) → viewer | Load Three.js, bites, food and kitchen in that order. Keep accessible labels and the announcement region connected to the controls. |
-| Viewer → recipe | `plateBreakfast(scene)` adds the objects and returns the meal. `separate(amount)` moves layers from 0 through 1. `frame(now)` takes milliseconds and reports whether crumbs still need animation. |
-| Viewer → meal | `hit(camera,u,v)` uses normalized canvas coordinates from the top left. A miss returns null. **Never pass a miss to bite.** `bite(null,yaw,reduced)` requests automatic selection. Yaw is in radians. A direct bite takes the hit object. |
-| Meal → viewer | `count` counts bites. `done` switches the primary action to seconds. `serve()` resets the food. The viewer resets the camera separately. Meal state belongs to the open page. |
-| Source → table | [build.cjs](build.cjs) inlines scripts, CSS, both fonts and licenses. One HTML file avoids split asset versions and lets the diner save a working copy. A second tracked copy of the app requires an exact build comparison. |
+Follow [the architecture](ARCHITECTURE.md) for the gesture path, coordinate systems, return values and packaging. Check the result against the [eating plan](tests/qa-browser/eating/QA_PLAN.md), including a second cut through the first.
 
 ## Who is at the table
 
-The [Concept of Operations](CONOPS.md) owns the four scenarios. Use these audience and voice cues when changing how the meal looks, reads or responds.
-
-| Scenario | Audience and perspective | Voice and feedback |
-| --- | --- | --- |
-| [S1](CONOPS.md#s1--come-back-for-lunch) | A visitor may have only a phone and a link or a saved file. | Put the food first. Warm gold, cream text and a dark table frame the dish. Keep the controls legible on a phone. If graphics fail, explain how to recover. |
-| [S2](CONOPS.md#s2--choose-a-mouthful) | The diner directs the meal. A nearby observer sees the same missing piece. | Short action labels distinguish eating, looking and resetting. Announce bite counts for people using assistive output. Keep the tally out of the visual centerpiece. |
-| [S3](CONOPS.md#s3--finish-and-ask-for-seconds) | Touch, mouse and keyboard users need to recognize when the plate is empty. | Keep the same primary button. Change **Take a bite** to **Seconds?** only at the empty plate. Announce the fresh serving when it arrives. |
-| [S4](CONOPS.md#s4--hand-over-the-kitchen) | A new maintainer may know nothing of the original conversation. | Keep work instructions here in the repo. Put only the diner experience in the rendered page. |
+The [Concept of Operations](CONOPS.md) follows the diner and the next cook. The [audience](AUDIENCE.md) and [voice](VOICE.md) guides cover the cues each needs. Use the [next order](ROADMAP.md#when-the-next-order-arrives) to plan another meal.

@@ -10,7 +10,7 @@ A diner opens [the table](https://xasmodeanx.github.io/kitchen/) on a phone or c
 
 **Coming back later.** A diner can [save a serving](README.md) before going offline. The file keeps that edition of the meal. It opens on its own, even if the kitchen has since changed the menu. Opening the link on another device starts a separate meal.
 
-**If the plate never appears.** The page explains when graphics are unavailable and disables the controls. The diner can try a WebGL-capable browser with graphics acceleration. Losing the graphics context during lunch leaves a reload message. Reloading starts a full serving.
+**If the plate never appears.** The page explains when graphics are unavailable and disables the controls. The diner can try a WebGL-capable browser with graphics acceleration. Losing the graphics context during lunch disables the controls and requests a reload. After a resize the message can be [hard to read](ROADMAP.md#open-work). Reloading starts a full serving.
 
 ## S2 · Choose a mouthful
 
@@ -49,4 +49,4 @@ The handover succeeds when a cook can reproduce the served meal and explain the 
 | S3 | A clean plate and a complete second serving | T007 and T008 |
 | S4 | Reproducible lunch and an accurate handover | T010 and T011 |
 
-The [requirements](REQUIREMENTS.md) state the promises. The [verification record](VERIFICATION.md) distinguishes tested outcomes from observations and open questions. The [constraints](CONSTRAINTS.md) explain what could prevent a diner or cook from completing the journey.
+The [audience](AUDIENCE.md) and [voice](VOICE.md) guides explain what each person sees or hears. The [requirements](REQUIREMENTS.md) state the promises. The [verification record](VERIFICATION.md) distinguishes tested outcomes from observations and open questions. The [constraints](CONSTRAINTS.md) explain what could prevent a diner or cook from completing the journey.

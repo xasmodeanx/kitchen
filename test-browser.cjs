@@ -29,7 +29,7 @@ async function check() {
     await page.waitForSelector('#loading', {state:'hidden'});
     await page.evaluate(() => document.fonts.ready);
     const initial = await page.screenshot();
-    // Lower the camera to the rim, where the ceramic occludes a strip of syrup.
+    // KIT-REQ-003 · Lower the camera to the rim, where the ceramic occludes a strip of syrup.
     await page.mouse.move(193,490);
     await page.mouse.down();
     await page.mouse.move(193,370);
@@ -41,12 +41,14 @@ async function check() {
     await button('reset').tap();
     await tap(217,537);
     assert.match(await status(), /Bite 2 /);
+    // KIT-REQ-009 · Check the control and count. The extended replay checks pixels.
     await button('layers').tap();
     assert.equal(await button('layers').getAttribute('aria-pressed'), 'true');
     await button('reset').tap();
     assert.match(await status(), /Bite 2 /);
     console.log('Rim, visible food, separation control and reset passed');
 
+    // KIT-REQ-007 · Keyboard completion.
     await button('bite').focus();
     for (let i=0; i<32 && !(await status()).startsWith('Plate cleared'); i++) {
       await page.keyboard.press('Enter');
@@ -55,6 +57,7 @@ async function check() {
     assert.equal(await button('bite').innerText(), 'Seconds?');
     assert(await button('layers').isHidden());
     assert(!(await page.screenshot()).equals(initial));
+    // KIT-REQ-008 · Touch refill restores the opening image.
     await button('bite').tap();
     await tap(35,310); // Clear the touch hover on the button.
     await page.mouse.move(1,1);

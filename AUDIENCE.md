@@ -1,0 +1,15 @@
+# Who sits at the table
+
+Use the [operating scenarios](CONOPS.md) to identify the people affected by a change. The same person can switch roles. Follow the matching [voice guide](VOICE.md) before choosing words, controls or defaults.
+
+| Situation | What the person knows and wants | What reaches them | Boundary to preserve |
+| --- | --- | --- | --- |
+| [S1](CONOPS.md#s1--come-back-for-lunch) · First visit | A visitor may have only a link and a phone. They want to recognize the food and start. | A whole plate, dish name, short description and actions. A short landscape window can hide the description and gesture hint. | An essential action must make sense without the extra prose. A graphics error needs its own usable explanation. |
+| S1 · Later recipient | Someone saved a copy, received a file or followed a link. They might expect another person's leftovers. | A new serving of the edition they open. The saved file travels without the repo. | A copy keeps the edition. Progress belongs to the open page. A downloaded copy cannot silently acquire a later fix. |
+| [S2](CONOPS.md#s2--choose-a-mouthful) · Diner directing the bite | A pointer user chooses a location. A keyboard user can ask the kitchen to choose and inspect with arrows and zoom. | The bite changes the food. Inspection controls change the view. | Position selection and automatic choice are distinct experiences. Avoid assuming keyboard users can target a particular berry. |
+| S2 · Person beside the diner | A spectator sees the same screen and might point to a specific cut. | Visible changes such as missing toppings and the inside of the stack. | A handover of the device keeps the current portion. Following a link creates a separate one. |
+| S2–S3 · Assisted or reduced-motion use | A diner may rely on focus, control names, status updates or less movement. | The page exposes a bite count, completion and refill status. Reduced motion settles crumbs and separation immediately. | Status does not locate cuts or measure remaining food. Spoken delivery is unverified. Automatic rotation remains opt-in. |
+| [S3](CONOPS.md#s3--finish-and-ask-for-seconds) · Finishing | The diner decides whether to stop, pass the plate or eat again. | The empty plate, a changed primary action and a clean-plate message where space allows. | Empty is a valid finish. A fresh serving follows an explicit order or a new load. |
+| [S4](CONOPS.md#s4--hand-over-the-kitchen) · Next cook | A person or assistant arrives with a checkout and perhaps no conversation. They need the agreed experience, evidence and next safe action. | The public repository, guides, test procedures and published file. | Keep personal context, private notes, credentials and browser profiles out of every tracked file and outgoing commit. |
+
+When adding a meal, check who else might see it, who acts, who only observes, what survives an interruption and what a recipient of a detached copy will infer. Preserve the distinction between observed behavior and an audience assumption.

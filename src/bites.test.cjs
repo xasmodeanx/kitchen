@@ -7,6 +7,7 @@ const scope=vm.createContext({THREE:require('./vendor/three.min.js')});
 vm.runInContext(fs.readFileSync(require.resolve('./bites.js'),'utf8'),scope);
 const field=()=>scope.createBiteField(7,.72,1.91);
 
+// KIT-REQ-004 · Boundary union, plus field reset for KIT-REQ-008.
 test('Overlaps remove the interior edge and refill clears the entire mask',()=>{
   const dish=field();
   assert.equal(dish.contour().length,0);
@@ -27,6 +28,7 @@ test('Overlaps remove the interior edge and refill clears the entire mask',()=>{
   assert.equal(dish.contour().length,0);
 });
 
+// KIT-REQ-007 · Sample coverage must advance, including after manual input.
 test('Automatic bites advance even after manual bites and rotation',()=>{
   for(const start of [0,.5,2,4,6]){
     const dish=field();

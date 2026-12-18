@@ -6,12 +6,30 @@ The diner asked for lifelike Three.js food, a seat on GitHub Pages, a way to eat
 | --- | --- | --- | --- |
 | KIT-REQ-001 | The dish shall look like a freshly plated stack of buttermilk pancakes from different viewing angles. | The food should remain convincing when turned. | The diner wants lifelike food. |
 | KIT-REQ-002 | The diner shall be able to open the meal on GitHub Pages. | Follow a link to the table. | This is the agreed place to return for lunch. |
-| KIT-REQ-003 | A tap or click on visible food shall take a bite at the selected location. | Choose your own mouthful. | A display alone left the diner hungry. |
+| KIT-REQ-003 | A tap or click on an edible part of the dish shall take a bite at the selected location. | Choose your own mouthful. | A display alone left the diner hungry. |
 | KIT-REQ-004 | The remaining pancakes shall show their interior along the edge of a bite. | Inspect the crumb where food was removed. | A flat cutout breaks the illusion. |
-| KIT-REQ-005 | A bite shall remove the toppings it takes in. | The toppings go with the bite. | Floating glaze or fruit spoils the effect. |
+| KIT-REQ-005 | A bite shall remove the selected garnish and any glaze covering the bitten area. | The toppings go with the bite. | Floating glaze or fruit spoils the effect. |
 | KIT-REQ-006 | A bite before the last shall leave crumbs on the plate. | Each mouthful leaves a few traces. | The diner asked for a visible consequence. |
 | KIT-REQ-007 | The diner shall be able to finish the meal with an empty plate. | Clear the last scraps too. | Tiny leftovers should never prevent completion. |
 | KIT-REQ-008 | The diner shall be able to request a full new serving after finishing. | Choose seconds at the empty plate. | The meal is meant to be repeatable. |
 | KIT-REQ-009 | The diner shall be able to inspect a partly eaten serving without changing how much remains. | Looking around preserves your bites. | A gesture meant to inspect the plate should not eat it. |
 | KIT-REQ-010 | A maintainer shall be able to reproduce the served file from a clean copy of the recorded source. | Rebuild lunch from this repository alone. | A later chat may have no access to the original kitchen. |
 | KIT-REQ-011 | The project record shall reflect the current meal after each change. | Keep the plan, recipe and checks in step with what is served. | A stale recipe can steer the next cook toward the wrong meal. |
+
+## Reading these promises
+
+[CONOPS](CONOPS.md) gives the operating context. S1 covers recognition and access, S2 covers choosing and inspecting, S3 covers finishing and seconds, and S4 covers the next cook. The diner asked for lifelike food on Pages, eating, repeat visits and a maintainable recipe. The specific experience of a cut, its toppings and crumbs are ways the first meal made eating visible. T001 uses [visual criteria](tests/qa-browser/dining/QA_PLAN.md) and a reviewer’s judgment. No pixel threshold establishes realism.
+
+For this meal, edible targets include pancakes, syrup and garnishes. Scattered decoration, loose crumbs and the plate are excluded. A hit on a garnish takes the whole registered group. [The recipe](RECIPE.md) describes nearby toppings and the current cut. A particular cut radius, a single-file build and the threshold for clearing scraps are [design choices](ARCHITECTURE.md). A saved edition opens fresh. Progress across page loads and a second dish are outside the current order.
+
+## Decision history
+
+The inspection-only plate at `96feaa6` did not meet the later request to eat. The edible serving at `36906ca` superseded that experience. The eleven promises were first recorded at `049a08e`. The four scenarios at `73d9ba6` made their context explicit.
+
+The documentation review on 2026-12-18 kept all eleven IDs. These clarifications preserve the served behavior and make the acceptance questions more precise.
+
+- KIT-REQ-003 previously read “A tap or click on visible food shall take a bite at the selected location.” The new wording distinguishes edible targets from decoration. The near rim can block a hidden target.
+- KIT-REQ-005 previously read “A bite shall remove the toppings it takes in.” The revision identifies what to look for on direct garnish and glaze cuts. Check nearby fruit and untouched toppings separately in T005.
+- KIT-REQ-011 retains its original wording. T011 checks the plan, recipe and evidence against the meal as well as what a new cook can establish from the records. The [maintenance instructions](AGENTS.md) apply to every meal.
+
+Keep the same ID when clarifying the same outcome. Record previous wording, decision, reason and affected checks. For a new need allocate a fresh ID. Keep a retired or superseded ID in history with the decision and replacement, if any. Obtain agreement before losing an existing capability.

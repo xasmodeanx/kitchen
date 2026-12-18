@@ -8,12 +8,12 @@ Four pancakes, two pats of butter, blueberries, mint and maple syrup. You can tu
 
 | When you want to… | At the table |
 | --- | --- |
-| Pick a bite | Tap or click the food. The cut goes through all four layers. |
+| Pick a bite | Tap or click the food. A bite through the stack cuts all four layers. |
 | Let the kitchen choose | Use **Take a bite**. Enter or Space works with the button focused. |
 | Look around | Drag, use the circular arrows for automatic rotation, or focus the scene and use the arrow keys. |
 | Look closer | Pinch, scroll, or use + and −. Full screen appears where supported. |
 | Inspect a cut | **See layers** lifts the cakes and hides the glaze. **Restack** brings it back. |
-| Get your bearings | **Reset view** or Home restores the camera and closes the layers. The bites stay gone. |
+| Get your bearings | Use **Reset view**, or press Home with the scene focused, to restore the camera and close the layers. The bites stay gone. |
 | Order seconds | Finish the stack. **Seconds?** serves a fresh plate. |
 
 ### How lunch happened
@@ -26,9 +26,10 @@ That was how we discovered the difference between a beautiful stack and lunch. W
 
 ### Back in the kitchen
 
-- [Concept of Operations (CONOPS)](CONOPS.md) follows a diner from the first bite to seconds and a new cook through the handover.
-- [Recipe card](RECIPE.md) covers the ingredients, the order of assembly, and why a bite works.
-- [Kitchen notes for the next cook](AGENTS.md) explain how to check the current plan, reproduce lunch and keep the records current.
-- [What to preserve](REQUIREMENTS.md) pairs with [how to check it](VERIFICATION.md). [Constraints](CONSTRAINTS.md) explain which changes need special care.
+- **Returning to cook?** Start with the [current order](ROADMAP.md), [working instructions](AGENTS.md) and [change history](CHANGELOG.md).
+- [Concept of Operations](CONOPS.md) follows the diner and the cook. [Audience](AUDIENCE.md) and [voice](VOICE.md) explain who sees what and how the table responds.
+- [Recipe 01](RECIPE.md) gives the ingredients and method. [Architecture](ARCHITECTURE.md) explains the design and trade-offs.
+- [Promises](REQUIREMENTS.md), [limits](CONSTRAINTS.md) and [evidence](VERIFICATION.md) lead to the [browser checks](tests/qa-browser/README.md).
+- [Serving and recovery](RELEASE.md) and [sustainment](SUSTAINMENT.md) cover delivery, upkeep and handover.
 
 **One repo, one working main.** Edit [the ingredients](src/). The root [index.html](index.html) is the self-contained serving. From a clean checkout, run `node build.cjs --check` to compare the two without changing anything.
